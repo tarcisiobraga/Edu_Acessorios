@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDÚ ACESSÓRIOS | Assistência Técnica e Acessórios</title>
+    <meta name="description"
+        content="Assistência técnica especializada e acessórios premium para celular. Qualidade, rapidez e confiança em Nazaré da Mata.">
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='25' y='5' width='50' height='90' rx='8' fill='%23FFD500'/><rect x='30' y='15' width='40' height='60' rx='2' fill='%23050505'/><circle cx='50' cy='82' r='4' fill='%23050505'/></svg>"
+        type="image/svg+xml">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <img src="img/Navbar-removebg-preview.png" alt="EDÚ ACESSÓRIOS">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Início</a></li>
+                <li><a href="#accessories">Acessórios</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="header-cta hide-mobile">
+                <a href="https://wa.me/5581982817506" class="btn btn-outline btn-sm">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <img src="img/hero.png" alt="Repair Hero">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="reveal">
+                    <span class="hero-tag">Tecnologia & Confiança</span>
+                    <h1 class="text-gradient">Seu celular <span class="accent-yellow">novo de novo.</span></h1>
+                    <p>Acessórios de alta performance para quem não abre mão da qualidade.</p>
+                    <div class="hero-actions">
+                        <a href="#accessories" class="btn btn-secondary">Ver Acessórios</a>
+                        <a href="https://wa.me/5581982817506" class="btn btn-outline">
+                            <i class="fab fa-whatsapp"></i> Fale conosco
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="container reveal">
+                <span class="section-tag">Nossa Essência</span>
+                <p>A <span class="accent-yellow">EDÚ ACESSÓRIOS</span> é referência em assistência técnica e acessórios
+                    para celular, oferecendo atendimento rápido, serviço especializado e soluções confiáveis para o seu
+                    dia a dia.</p>
+                <div class="line"></div>
+            </div>
+        </section>
+
+        <section id="accessories">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Catálogo</span>
+                    <h2>Acessórios Selecionados</h2>
+                </div>
+
+                <div class="accessories-carousel reveal">
+                    <div class="carousel-track-wrapper">
+                        <div class="carousel-track" id="carouselTrack">
+                            <div class="carousel-slide">
+                                <img src="img/Capas celular.webp" alt="Capinhas">
+                                <div class="accessory-info">
+                                    <h3>Capinhas Premium</h3>
+                                    <p>Proteção e estilo em cada detalhe.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="img/Fone sem fio.webp" alt="Fones">
+                                <div class="accessory-info">
+                                    <h3>Áudio & Fones</h3>
+                                    <p>A melhor experiência sonora para você.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="img/Carregador V8 Hmaston.webp" alt="Energia">
+                                <div class="accessory-info">
+                                    <h3>Energia & Carregadores</h3>
+                                    <p>Carregamento rápido e seguro.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="img/Cabos Hmaston.jfif" alt="Cabos">
+                                <div class="accessory-info">
+                                    <h3>Cabos de Qualidade</h3>
+                                    <p>Conectividade sem interrupções.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="img/Fone com fio.jfif" alt="Fones com Fio">
+                                <div class="accessory-info">
+                                    <h3>Fones com Fio</h3>
+                                    <p>Clássicos com alta fidelidade.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="img/Headset.webp" alt="Headsets Gaming">
+                                <div class="accessory-info">
+                                    <h3>Headsets Gaming</h3>
+                                    <p>Imersão total no seu entretenimento.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Anterior">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Próximo">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="carousel-dots" id="carouselDots">
+                        <button class="dot active" data-index="0"></button>
+                        <button class="dot" data-index="1"></button>
+                        <button class="dot" data-index="2"></button>
+                        <button class="dot" data-index="3"></button>
+                        <button class="dot" data-index="4"></button>
+                        <button class="dot" data-index="5"></button>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 60px;" class="reveal">
+                    <a href="https://wa.me/5581982817506" class="btn btn-primary">
+                        Veja Acessórios
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Especialidades</span>
+                    <h2>Excelência em Assistência Técnica</h2>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <i class="fas fa-mobile-screen service-icon"></i>
+                        <h3>Troca de Tela</h3>
+                        <p>Telas premium com garantia de brilho, nitidez e sensibilidade original.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-battery-full service-icon"></i>
+                        <h3>Troca de Bateria</h3>
+                        <p>Devolvemos a autonomia do seu aparelho com células de alta durabilidade.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-microchip service-icon"></i>
+                        <h3>Reparo de Placa</h3>
+                        <p>Intervenções avançadas em nível de componente para casos complexos.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-camera service-icon"></i>
+                        <h3>Troca de Câmera</h3>
+                        <p>Recupere a qualidade das suas fotos com lentes e sensores originais.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-bolt service-icon"></i>
+                        <h3>Conector de Carga</h3>
+                        <p>Soluções para problemas de carregamento e mau contato USB/Lightning.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-layer-group service-icon"></i>
+                        <h3>Troca de Tampa Traseira</h3>
+                        <p>Acabamento impecável na troca da tampa traseira.</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;" class="reveal">
+                    <a href="https://wa.me/5581982817506" class="btn btn-primary">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="diff">
+            <div class="container">
+                <div class="diff-grid reveal">
+                    <div class="diff-item">
+                        <i class="fas fa-bolt"></i>
+                        <h4>Atendimento Rápido</h4>
+                    </div>
+                    <div class="diff-item">
+                        <i class="fas fa-shield-halved"></i>
+                        <h4>Serviço com Garantia</h4>
+                    </div>
+                    <div class="diff-item">
+                        <i class="fas fa-user-gear"></i>
+                        <h4>Técnicos Especialistas</h4>
+                    </div>
+                    <div class="diff-item">
+                        <i class="fas fa-gem"></i>
+                        <h4>Peças Premium</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="cta-final">
+            <div class="container reveal">
+                <div class="cta-box">
+                    <h2>Precisa consertar ou proteger seu celular?</h2>
+                    <p>Fale agora com nossos especialistas e receba atendimento de alto padrão.</p>
+                    <div class="cta-btns">
+                        <a href="https://wa.me/5581982817506" class="btn btn-primary">
+                            <i class="fab fa-whatsapp"></i> Falar Agora
+                        </a>
+                        <a href="https://www.instagram.com/eduacessorios/" class="btn btn-outline">
+                            <i class="fab fa-instagram"></i> Ver no Instagram
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="reveal">
+                        <div class="contact-item">
+                            <h4>Localização</h4>
+                            <p>Rodoviária de Nazaré da Mata</p>
+                            <div class="map-container">
+                                <iframe
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d494.1808061497587!2d-35.22640498283512!3d-7.742377989715883!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab9d8178d669ad%3A0x6a969660773ad684!2sCentro%20Comercial%20Marcelo%20Severino%20da%20Silva!5e0!3m2!1spt-BR!2sbr!4v1776901098411!5m2!1spt-BR!2sbr"
+                                    style="border:0;" allowfullscreen="" loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/5581982817506">(81) 98281-7506</a><br>
+                            <a href="https://wa.me/558199842700">(81) 99984-2700</a>
+                        </div>
+                    </div>
+                    <div class="reveal">
+                        <div class="contact-item">
+                            <h4>Siga-nos</h4>
+                            <a href="https://www.instagram.com/eduacessorios/" class="instagram-link">
+                                <i class="fab fa-instagram"></i> Veja meus serviços
+                            </a>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Horário</h4>
+                            <p>Segunda à Sábado: 08:00 às 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <img src="img/Logo_Edú_Acessórios-removebg-preview.png" alt="EDÚ ACESSÓRIOS">
+                    <p>Referência em assistência técnica especializada e acessórios premium em Nazaré da Mata.</p>
+                </div>
+                <div class="footer-nav">
+                    <div class="footer-col">
+                        <h4>Links</h4>
+                        <ul>
+                            <li><a href="#home">Início</a></li>
+                            <li><a href="#services">Serviços</a></li>
+                            <li><a href="#accessories">Acessórios</a></li>
+                            <li><a href="#contact">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Social</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/ewertonrepair?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                                    target="_blank">Instagram</a></li>
+                            <li><a href="https://wa.me/5581982817506" target="_blank">WhatsApp</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EDÚ ACESSÓRIOS. Todos os direitos reservados.</p>
+                <p class="footer-credit">Produzido por <a href="https://www.instagram.com/tinfotech_nz/" target="_blank" rel="noopener">TinfoTech</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5581982817506" class="whatsapp-float" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
